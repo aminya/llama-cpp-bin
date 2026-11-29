@@ -1,6 +1,6 @@
 channel=prerelease
-package_tag=b12843
-asset_tag=b12843
-pkgver=b12843
+package_tag=b12847
+asset_tag=b12847
+pkgver=b12847
 pkgrel=1
 variants=vulkan,cuda12,cuda13,rocm,openvino,sycl-fp16,sycl-fp32
