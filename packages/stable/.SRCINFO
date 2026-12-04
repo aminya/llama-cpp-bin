@@ -1,6 +1,6 @@
 pkgbase = llama-cpp-bin
 	pkgdesc = Official llama.cpp stable CPU core and commands
-	pkgver = 1.1.0
+	pkgver = 1.1.1
 	pkgrel = 1
 	url = https://github.com/ggml-org/llama.cpp
 	arch = x86_64
@@ -28,37 +28,37 @@ pkgbase = llama-cpp-bin
 	conflicts = llama.cpp-vulkan-bin
 	conflicts = llama-cpp
 	conflicts = llama-cpp-prerelease-bin
-	noextract = core-llama-b12774-bin-ubuntu-x64.tar.gz
-	noextract = backend-vulkan-llama-b12774-bin-ubuntu-vulkan-x64.tar.gz
-	noextract = backend-cuda12-llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz
-	noextract = cudart-cuda12-cudart-llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz
-	noextract = backend-cuda13-llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz
-	noextract = cudart-cuda13-cudart-llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz
-	noextract = backend-rocm-llama-b12774-bin-ubuntu-rocm-10.0-x64.tar.gz
-	noextract = backend-openvino-llama-b12774-bin-ubuntu-openvino-2026.4.1-x64.tar.gz
-	noextract = backend-sycl-fp16-llama-b12774-bin-ubuntu-sycl-fp16-x64.tar.gz
-	noextract = backend-sycl-fp32-llama-b12774-bin-ubuntu-sycl-fp32-x64.tar.gz
+	noextract = core-llama-b12977-bin-ubuntu-x64.tar.gz
+	noextract = backend-vulkan-llama-b12977-bin-ubuntu-vulkan-x64.tar.gz
+	noextract = backend-cuda12-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz
+	noextract = cudart-cuda12-cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz
+	noextract = backend-cuda13-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz
+	noextract = cudart-cuda13-cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz
+	noextract = backend-rocm-llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz
+	noextract = backend-openvino-llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz
+	noextract = backend-sycl-fp16-llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz
+	noextract = backend-sycl-fp32-llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz
 	options = !strip
-	source = core-llama-b12774-bin-ubuntu-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-x64.tar.gz
-	source = backend-vulkan-llama-b12774-bin-ubuntu-vulkan-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-vulkan-x64.tar.gz
-	source = backend-cuda12-llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz
-	source = cudart-cuda12-cudart-llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/cudart-llama-b12774-bin-ubuntu-cuda-12.8-x64.tar.gz
-	source = backend-cuda13-llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz
-	source = cudart-cuda13-cudart-llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/cudart-llama-b12774-bin-ubuntu-cuda-13.5-x64.tar.gz
-	source = backend-rocm-llama-b12774-bin-ubuntu-rocm-10.0-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-rocm-10.0-x64.tar.gz
-	source = backend-openvino-llama-b12774-bin-ubuntu-openvino-2026.4.1-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-openvino-2026.4.1-x64.tar.gz
-	source = backend-sycl-fp16-llama-b12774-bin-ubuntu-sycl-fp16-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-sycl-fp16-x64.tar.gz
-	source = backend-sycl-fp32-llama-b12774-bin-ubuntu-sycl-fp32-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-ubuntu-sycl-fp32-x64.tar.gz
-	sha256sums = ab5837cca2317cfb7ecb5f85b550934e7355cd9df74cdde6e106581457034dbb
-	sha256sums = 75b7044df1232bd5bc78ffc753f14a5a44d9f3b5c67228b6103705c57084d02d
-	sha256sums = 0b21de91989e04e7cca05a320b1c075046ce427b59256ba51038df61e52bd5fe
-	sha256sums = b8fd3ce0bf1a3f437bcd2b2df81e635828d58f3c9f0606faddbe813d56589590
-	sha256sums = 15ffe2e6ab20d9383d22ce96e1376a05966b343c3b23e8b4294a602318b5274f
-	sha256sums = bf83f2f5c3a0885fd99b3910cf69997d62976fd6b81b9a8e1230d6f698306bf5
-	sha256sums = 3d77aaa712a3253b0fc4c892bc1a1430d90dc7a103c11c7cb80c2a20cee9921d
-	sha256sums = c805e6978981d08e22e06ac290e56cd12e43f70cb7f8e433897d64828bba618e
-	sha256sums = fe42de4d9359a6f3270f9e09668ee3c51ac47c20f89a9af355b9d0daae9f8478
-	sha256sums = 02d58790bf8ba0cda1c09e0cced8f8826f1f98339b2aa32b75f35bab1e39a208
+	source = core-llama-b12977-bin-ubuntu-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz
+	source = backend-vulkan-llama-b12977-bin-ubuntu-vulkan-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-vulkan-x64.tar.gz
+	source = backend-cuda12-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz
+	source = cudart-cuda12-cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz
+	source = backend-cuda13-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz
+	source = cudart-cuda13-cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz
+	source = backend-rocm-llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz
+	source = backend-openvino-llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz
+	source = backend-sycl-fp16-llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz
+	source = backend-sycl-fp32-llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz
+	sha256sums = 59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b
+	sha256sums = 0c594d3959fc30b3bec61f7a6a488552bc78d97f3793ebd9e96400a4c168381a
+	sha256sums = 894a5a682bf6dd95782b2f3225da8eb042ec99dc1d934b0d6d8ac1088a2b9ef9
+	sha256sums = 55bdcd57443b431f9397a7256dc9d292ceb9b001e452405be0d72662bc948964
+	sha256sums = 2681e4e0c6ce86cd6ff90130b830a8afbeeb8da66ecb31003c22fd9b3e12b043
+	sha256sums = 3be25df1d65371c4d7bba014ed12b8c4f2fcc557c3df2202b781503b6b876ba2
+	sha256sums = 5ceb725790715a57e3dce0f4098bb46e8794fcc7cebb1d8af828d033d6a5f911
+	sha256sums = 0edee1d1305417614648490fb093edbcb594a36e8323d8debca1d2b65c3b7740
+	sha256sums = 81de243af7e711ea5f1774f3402939a430745166fee1ca373d58a520b415b16e
+	sha256sums = eacf77e5cf4748f5cbde031759da700d67e016668b16f1394c67b18656bdd0ae
 
 pkgname = llama-cpp-bin
 	pkgdesc = Official llama.cpp stable CPU core and commands
@@ -88,7 +88,7 @@ pkgname = llama-cpp-bin
 
 pkgname = llama-cpp-vulkan-bin
 	pkgdesc = Official llama.cpp stable Vulkan backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = vulkan-driver
 	optdepends = vulkan-intel: Intel GPU acceleration
 	optdepends = vulkan-radeon: AMD GPU acceleration
@@ -102,7 +102,7 @@ pkgname = llama-cpp-vulkan-bin
 
 pkgname = llama-cpp-cuda12-bin
 	pkgdesc = Official llama.cpp stable CUDA 12 backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = nvidia-libgl
 	provides = llama-cpp-cuda12
 	conflicts = llama-cpp-vulkan
@@ -114,7 +114,7 @@ pkgname = llama-cpp-cuda12-bin
 
 pkgname = llama-cpp-cuda13-bin
 	pkgdesc = Official llama.cpp stable CUDA 13 backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = nvidia-libgl
 	provides = llama-cpp-cuda13
 	conflicts = llama-cpp-vulkan
@@ -126,7 +126,7 @@ pkgname = llama-cpp-cuda13-bin
 
 pkgname = llama-cpp-rocm-bin
 	pkgdesc = Official llama.cpp stable ROCm backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = hip-runtime-amd
 	depends = hipblas
 	depends = rocblas
@@ -140,7 +140,7 @@ pkgname = llama-cpp-rocm-bin
 
 pkgname = llama-cpp-openvino-bin
 	pkgdesc = Official llama.cpp stable OpenVINO backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	optdepends = intel-compute-runtime: Intel GPU acceleration
 	provides = llama-cpp-openvino
 	conflicts = llama-cpp-vulkan
@@ -152,7 +152,7 @@ pkgname = llama-cpp-openvino-bin
 
 pkgname = llama-cpp-sycl-fp16-bin
 	pkgdesc = Official llama.cpp stable SYCL FP16 backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = intel-oneapi-compiler-dpcpp-cpp-runtime
 	optdepends = intel-compute-runtime: Intel GPU acceleration
 	provides = llama-cpp-sycl-fp16
@@ -165,7 +165,7 @@ pkgname = llama-cpp-sycl-fp16-bin
 
 pkgname = llama-cpp-sycl-fp32-bin
 	pkgdesc = Official llama.cpp stable SYCL FP32 backend
-	depends = llama-cpp-bin=1.1.0-1
+	depends = llama-cpp-bin=1.1.1-1
 	depends = intel-oneapi-compiler-dpcpp-cpp-runtime
 	optdepends = intel-compute-runtime: Intel GPU acceleration
 	provides = llama-cpp-sycl-fp32
