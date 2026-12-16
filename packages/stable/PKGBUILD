@@ -9,7 +9,7 @@ pkgname=(
   'llama-cpp-sycl-fp16-bin'
   'llama-cpp-sycl-fp32-bin'
 )
-pkgver=1.1.1
+pkgver=1.2.0
 pkgrel=1
 pkgdesc='Official llama.cpp stable CPU core and commands'
 arch=('x86_64')
@@ -41,8 +41,8 @@ optdepends=(
   'llama-cpp-sycl-fp32-bin: SYCL FP32 acceleration backend'
 )
 
-_upstream_tag='b12977'
-_core_archive='core-llama-b12977-bin-ubuntu-x64.tar.gz'
+_upstream_tag='b13368'
+_core_archive='core-llama-b13368-bin-ubuntu-x64.tar.gz'
 _backend_variants=(
   'vulkan'
   'cuda12'
@@ -54,50 +54,50 @@ _backend_variants=(
 )
 
 source=(
-  "${_core_archive}::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-x64.tar.gz"
-  'backend-vulkan-llama-b12977-bin-ubuntu-vulkan-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-vulkan-x64.tar.gz'
-  'backend-cuda12-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  'cudart-cuda12-cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  'backend-cuda13-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
-  'cudart-cuda13-cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
-  'backend-rocm-llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz'
-  'backend-openvino-llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz'
-  'backend-sycl-fp16-llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz'
-  'backend-sycl-fp32-llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b12977/llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz'
+  "${_core_archive}::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-x64.tar.gz"
+  'backend-vulkan-llama-b13368-bin-ubuntu-vulkan-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-vulkan-x64.tar.gz'
+  'backend-cuda12-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  'cudart-cuda12-cudart-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/cudart-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  'backend-cuda13-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  'cudart-cuda13-cudart-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/cudart-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  'backend-rocm-llama-b13368-bin-ubuntu-rocm-10.0-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-rocm-10.0-x64.tar.gz'
+  'backend-openvino-llama-b13368-bin-ubuntu-openvino-2026.5.1-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-openvino-2026.5.1-x64.tar.gz'
+  'backend-sycl-fp16-llama-b13368-bin-ubuntu-sycl-fp16-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-sycl-fp16-x64.tar.gz'
+  'backend-sycl-fp32-llama-b13368-bin-ubuntu-sycl-fp32-x64.tar.gz::https://github.com/ggml-org/llama.cpp/releases/download/b13368/llama-b13368-bin-ubuntu-sycl-fp32-x64.tar.gz'
 )
 sha256sums=(
-  '59087e9af2e630a53bc41949c297b69a34d8c2b5aa6b60e1aa1fe11804d0a76b'
-  '0c594d3959fc30b3bec61f7a6a488552bc78d97f3793ebd9e96400a4c168381a'
-  '894a5a682bf6dd95782b2f3225da8eb042ec99dc1d934b0d6d8ac1088a2b9ef9'
-  '55bdcd57443b431f9397a7256dc9d292ceb9b001e452405be0d72662bc948964'
-  '2681e4e0c6ce86cd6ff90130b830a8afbeeb8da66ecb31003c22fd9b3e12b043'
-  '3be25df1d65371c4d7bba014ed12b8c4f2fcc557c3df2202b781503b6b876ba2'
-  '5ceb725790715a57e3dce0f4098bb46e8794fcc7cebb1d8af828d033d6a5f911'
-  '0edee1d1305417614648490fb093edbcb594a36e8323d8debca1d2b65c3b7740'
-  '81de243af7e711ea5f1774f3402939a430745166fee1ca373d58a520b415b16e'
-  'eacf77e5cf4748f5cbde031759da700d67e016668b16f1394c67b18656bdd0ae'
+  '20bc773e5520fd593df1cd7f51d9845f4b7e565296fbda940db739727358ba83'
+  'cf3808175fe69d93f2b5283a9585638603cb61a7b4e6bb7e03fc2f8994ebddd5'
+  'ded84158a9ea5af84349398dee449a17ab266584a2aa77ddfd1cf8dd7729cf82'
+  'c9bd3c9415eecbd5295e160845264d153e6715977be83b3469130d2900f5bc22'
+  '5e02a5c20816617e12a1a80bccb28adb796effd60a277280bedece458d7f3ebd'
+  '23b3f4a151e762dc15690450a4504b6d0e32cce441a6b6fbe9ae9c5cb3cb875d'
+  '3f1557a2e9a5c19f4eebb2d43a8b5a3a98c82a89083e9e0b2ea7134480437ad0'
+  'c6387ba97d5df24db233e40fea4c584cf84bdff53f6f4208f18ae90a800e70a5'
+  'b53c025a38b02643bf771f4f95b5a3444f45e5b49a8c8e8eb49a5760cbbb99f7'
+  'f2dc9b7d410e22141eb74d0dbb8e4198ef933ac7d3c1744faa4926fdaf9c4f3b'
 )
 noextract=(
   "${_core_archive}"
-  'backend-vulkan-llama-b12977-bin-ubuntu-vulkan-x64.tar.gz'
-  'backend-cuda12-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  'cudart-cuda12-cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  'backend-cuda13-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
-  'cudart-cuda13-cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
-  'backend-rocm-llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz'
-  'backend-openvino-llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz'
-  'backend-sycl-fp16-llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz'
-  'backend-sycl-fp32-llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz'
+  'backend-vulkan-llama-b13368-bin-ubuntu-vulkan-x64.tar.gz'
+  'backend-cuda12-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  'cudart-cuda12-cudart-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  'backend-cuda13-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  'cudart-cuda13-cudart-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  'backend-rocm-llama-b13368-bin-ubuntu-rocm-10.0-x64.tar.gz'
+  'backend-openvino-llama-b13368-bin-ubuntu-openvino-2026.5.1-x64.tar.gz'
+  'backend-sycl-fp16-llama-b13368-bin-ubuntu-sycl-fp16-x64.tar.gz'
+  'backend-sycl-fp32-llama-b13368-bin-ubuntu-sycl-fp32-x64.tar.gz'
 )
 
 declare -gA _backend_archive=(
-  [vulkan]='backend-vulkan-llama-b12977-bin-ubuntu-vulkan-x64.tar.gz'
-  [cuda12]='backend-cuda12-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  [cuda13]='backend-cuda13-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
-  [rocm]='backend-rocm-llama-b12977-bin-ubuntu-rocm-10.0-x64.tar.gz'
-  [openvino]='backend-openvino-llama-b12977-bin-ubuntu-openvino-2026.5-x64.tar.gz'
-  [sycl-fp16]='backend-sycl-fp16-llama-b12977-bin-ubuntu-sycl-fp16-x64.tar.gz'
-  [sycl-fp32]='backend-sycl-fp32-llama-b12977-bin-ubuntu-sycl-fp32-x64.tar.gz'
+  [vulkan]='backend-vulkan-llama-b13368-bin-ubuntu-vulkan-x64.tar.gz'
+  [cuda12]='backend-cuda12-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  [cuda13]='backend-cuda13-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  [rocm]='backend-rocm-llama-b13368-bin-ubuntu-rocm-10.0-x64.tar.gz'
+  [openvino]='backend-openvino-llama-b13368-bin-ubuntu-openvino-2026.5.1-x64.tar.gz'
+  [sycl-fp16]='backend-sycl-fp16-llama-b13368-bin-ubuntu-sycl-fp16-x64.tar.gz'
+  [sycl-fp32]='backend-sycl-fp32-llama-b13368-bin-ubuntu-sycl-fp32-x64.tar.gz'
 )
 declare -gA _backend_plugin=(
   [vulkan]='vulkan'
@@ -109,12 +109,12 @@ declare -gA _backend_plugin=(
   [sycl-fp32]='sycl'
 )
 declare -gA _cudart_archive=(
-  [cuda12]='cudart-cuda12-cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64.tar.gz'
-  [cuda13]='cudart-cuda13-cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64.tar.gz'
+  [cuda12]='cudart-cuda12-cudart-llama-b13368-bin-ubuntu-cuda-12.8-x64.tar.gz'
+  [cuda13]='cudart-cuda13-cudart-llama-b13368-bin-ubuntu-cuda-13.5-x64.tar.gz'
 )
 declare -gA _cudart_root=(
-  [cuda12]='cudart-llama-b12977-bin-ubuntu-cuda-12.8-x64'
-  [cuda13]='cudart-llama-b12977-bin-ubuntu-cuda-13.5-x64'
+  [cuda12]='cudart-llama-b13368-bin-ubuntu-cuda-12.8-x64'
+  [cuda13]='cudart-llama-b13368-bin-ubuntu-cuda-13.5-x64'
 )
 
 prepare() {

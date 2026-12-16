@@ -1,6 +1,6 @@
 channel=stable
-package_tag=v1.1.1
-asset_tag=b12977
-pkgver=1.1.1
+package_tag=v1.2.0
+asset_tag=b13368
+pkgver=1.2.0
 pkgrel=1
 variants=vulkan,cuda12,cuda13,rocm,openvino,sycl-fp16,sycl-fp32
